@@ -1,0 +1,8 @@
+{
+  "name": "CET252 Movies API",
+  "version": "2.0.0",
+  "description": "Database-driven REST API for movies prototype",
+  "title": "CET252 Movies API Docs",
+  "url": "http://localhost:3001",
+  "sampleUrl": "http://localhost:3001"
+}

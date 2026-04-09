@@ -1,0 +1,51 @@
+{
+  "name": "cet252-movies-prototype",
+  "version": "2.0.0",
+  "description": "CET252 portfolio prototype with Node/Express SQLite API and frontend client",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "client:start": "npx http-server CLIENT -p 5173 -c-1",
+    "docs:generate": "apidoc -i src/api -o APIDOC",
+    "test": "npm run test:api && npm run test:client",
+    "test:api": "jest --config jest.api.config.cjs",
+    "test:client": "jest --config jest.client.config.cjs"
+  },
+  "engines": {
+    "node": ">=20.10.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlberErre/express-movies-API.git"
+  },
+  "keywords": [
+    "API",
+    "REST",
+    "Express",
+    "movies",
+    "sqlite",
+    "cet252"
+  ],
+  "author": "Alber Erre",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/AlberErre/express-movies-API/issues"
+  },
+  "homepage": "https://github.com/AlberErre/express-movies-API#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "morgan": "^1.10.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "apidoc": "^1.2.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.1",
+    "http-server": "^14.1.1"
+  }
+}
